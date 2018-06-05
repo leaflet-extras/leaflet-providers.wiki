@@ -9,10 +9,3 @@
 3. Release (also pushes to github and publishes to npm)
 
         npm run release
-
-4. Update `gh-pages` branch
-
-        git checkout gh-pages
-        git pull origin master
-        # <commit merge>
-        git push origin gh-pages
