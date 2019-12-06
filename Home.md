@@ -8,4 +8,10 @@
 2. Add changes to `CHANGELOG.md` (and commit them)
 3. Release (also pushes to github and publishes to npm)
 
-        npm run release
+        npm run release-patch
+
+   or
+
+        npm run release-minor
+
+
