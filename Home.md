@@ -8,10 +8,11 @@
 2. Add changes to `CHANGELOG.md` (and commit them)
 3. Release (also pushes to github and publishes to npm)
 
-        npm run release-patch
+        npm version patch
 
    or
 
-        npm run release-minor
+        npm version minor
 
+Ref https://docs.npmjs.com/cli/v7/commands/npm-version#description
 
